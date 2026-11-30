@@ -104,6 +104,7 @@ section { margin-top: 72px; scroll-margin-top: 28px; }
 .when { font-size: 12px; color: var(--muted); white-space: nowrap; }
 .when.now::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--mint); margin-right: 8px; vertical-align: 1px; }
 .where { font-size: 14.5px; color: var(--argon); margin-top: 4px; }
+.where a { color: inherit; font-weight: 500; text-decoration: underline; text-decoration-color: var(--mint); text-underline-offset: 3px; }
 .body, .authors { font-size: 15px; color: var(--muted); margin-top: 8px; max-width: 46em; }
 .authors strong { color: var(--ink); font-weight: 600; }
 .note { font-size: 12px; color: var(--muted); margin-top: 8px; }
