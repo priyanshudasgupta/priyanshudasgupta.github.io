@@ -8,7 +8,7 @@ import { useEffect, useRef } from 'react';
 export default function SchlierenField({ dark, onInteract }) {
   const boxRef = useRef(null);
   const canvasRef = useRef(null);
-  const colors = useRef({ dot: '20,26,38', hot: '91,60,196' });
+  const colors = useRef({ dot: '14,34,41', hot: '0,201,150' });
   const redraw = useRef(() => {});
 
   // Re-read the palette whenever the theme flips.
@@ -115,7 +115,7 @@ export default function SchlierenField({ dark, onInteract }) {
         if (c >= cMin && c <= cMax) continue;
         ctx.drawImage(bg, c * SLOT * k, 0, SLOT * k, canvas.height, c * CW - PAD, 0, SLOT, H);
       }
-      // Dots keep the same size; displaced ones take on a faint violet tint,
+      // Dots keep the same size; displaced ones take on a mint tint,
       // stronger where they shift more, so the plume is just distinguishable.
       const al = look(), { dot, hot } = colors.current;
       const mix = (f) => { const A = dot.split(',').map(Number), B = hot.split(',').map(Number); return A.map((v, i) => Math.round(v + (B[i] - v) * f)).join(','); };

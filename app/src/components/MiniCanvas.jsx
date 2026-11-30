@@ -18,7 +18,7 @@ export default function MiniCanvas({ init, draw, height = 150, label, caption, p
       const cs = getComputedStyle(document.documentElement);
       const v = (n, d) => cs.getPropertyValue(n).trim() || d;
       const ink = v('--dot', '20,26,38');
-      S.colors = { ink, hot: v('--dot-hot', '91,60,196'), muted: v('--muted', '#59626F'), rule: v('--rule', '#D5DBE3'), dark: parseInt(ink, 10) > 128 };
+      S.colors = { ink, hot: v('--dot-hot', '0,201,150'), muted: v('--muted', '#50666C'), rule: v('--rule', '#D2DEE0'), dark: parseInt(ink, 10) > 128 };
     };
 
     let last = 0, raf = 0, running = false, visible = false;
